@@ -13,7 +13,7 @@ Do NOT load: files of platforms that are not `on`; other posts, except the last 
 
 **What to ask the maker for**, whatever tool made the media: the files, their order, and where they are stored; size and shape; which parts AI
 made; credits and licences that must be shown; facts that may be out of date by posting day. For a video also its length, language, and whether
-captions are burned in.
+captions are burned in. Take the file its maker delivered, never a copy saved from another platform: it may carry that app's mark.
 
 ## Process
 1. Settle the type. If the owner didn't say, take it from what arrived: one picture, several pictures, a video, or words alone.

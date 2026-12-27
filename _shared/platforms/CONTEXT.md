@@ -1,6 +1,7 @@
 # Platform limits - one file per platform
 
 One job: hold which post types each platform takes and what it allows, with the date it was checked and where it was read.
+Also what a new account there needs: handle, profile pictures, and when it can earn.
 
 | File | video | short-video | image | carousel | text | thread | story | link |
 |---|---|---|---|---|---|---|---|---|
@@ -20,6 +21,7 @@ What each type is: [post-types](../post-types.md).
 - Open only the files of platforms the post goes to.
 - Every number has a source. Most come from official pages. The few that don't are marked.
 - **App and API can differ.** Several platforms publish exact limits only for their API. Those lines say "API". The app may allow more or less: the upload screen decides.
+- A source marked "read as a search engine's copy" could not be opened itself. Open it before relying on the number.
 - "Not confirmed" means what it says. Don't turn it into a rule.
 
 ## When a number is wrong

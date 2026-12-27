@@ -27,6 +27,7 @@ Checked 2026-12-27. Limits change often: before relying on a number for somethin
 | Photo post texts | title 90 characters, description 4,000 (API) | [4] |
 | Photo | WebP or JPEG, up to 20 MB each, at most 1080p (API) | [2] |
 | Cover | for a video, through the API, one frame of the video; the first frame if none is chosen | [1] |
+| Username | 2 to 24 characters: letters, numbers, `_` and `.`; can change once in 30 days | [5] |
 
 ## Good to know
 - A photo post has a title and a description of its own, longer than a video's caption [4].
@@ -34,14 +35,26 @@ Checked 2026-12-27. Limits change often: before relying on a number for somethin
 - Text length is counted in UTF-16 units, so many emojis count as two or more [1].
 - Buttons and the caption cover the right side and the bottom of the picture. Keep words away from them, and look at the preview.
 
+## The account
+- From use, not from an official page: each account has its own email, and the app can hold several accounts and switch between them.
+
+## Earning
+- Creator Rewards Program: 18 or older (19 in South Korea), 10,000 followers, 100,000 video views in the last 30 days, and original videos of more than one minute
+  [6], [7]. Only in some countries.
+
 ## Made with AI
 - You must label AI-generated or heavily edited content that shows realistic scenes or people. Without a label it may be removed, restricted or labelled by TikTok [3].
 
 ## Not confirmed
 - The app's own limits for uploads, and its text posts and stories. TikTok's help pages could not be opened when this was checked.
+- Limits for the profile: 30 characters for the name and 80 for the bio are often quoted. The counter on the edit screen decides.
+- Which sounds a Business account may use. Fewer than a personal account, by most reports. Look before switching.
 
 ## Sources
 1. [Content Posting API: direct post](https://developers.tiktok.com/doc/content-posting-api-reference-direct-post)
 2. [Content Posting API: media requirements](https://developers.tiktok.com/doc/content-posting-api-media-requirements)
 3. [Community Guidelines: integrity and authenticity](https://www.tiktok.com/community-guidelines/en/integrity-authenticity)
 4. [Content Posting API: photos](https://developers.tiktok.com/doc/content-posting-api-reference-photo-post)
+5. [Changing your username](https://support.tiktok.com/en/getting-started/setting-up-your-profile/changing-your-username) (read as a search engine's copy)
+6. [Creator Rewards Program](https://www.tiktok.com/creator-academy/article/creator-rewards-program) (read as a search engine's copy)
+7. [Who is eligible](https://www.tiktok.com/support/faq_detail?id=7581821550694013452) (read as a search engine's copy)

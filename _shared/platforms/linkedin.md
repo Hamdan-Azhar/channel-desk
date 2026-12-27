@@ -29,6 +29,8 @@ Checked 2026-12-27. Limits change often: before relying on a number for somethin
 | Video file, API | MP4 | [3] |
 | Photo | up to 5 MB, at least 552×276, 1080 wide recommended, between 3:1 and 4:5 | [4] |
 | Document | PDF, PPT, PPTX, DOC or DOCX, up to 100 MB and 300 pages (API) | [5] |
+| Logo of a Page | 400×400 recommended, at least 268×268; PNG or JPEG, up to 3 MB | [6] |
+| Cover of a Page | 1512×256; PNG or JPEG, up to 3 MB | [6] |
 
 ## Good to know
 - With several photos, the first one is shown largest, and its shape decides the layout [4].
@@ -45,3 +47,4 @@ Checked 2026-12-27. Limits change often: before relying on a number for somethin
 3. [LinkedIn Videos API](https://learn.microsoft.com/en-us/linkedin/marketing/community-management/shares/videos-api)
 4. [LinkedIn Help: photos](https://www.linkedin.com/help/linkedin/answer/a527229)
 5. [LinkedIn Documents API](https://learn.microsoft.com/en-us/linkedin/marketing/community-management/shares/documents-api)
+6. [LinkedIn Help: Page images](https://www.linkedin.com/help/linkedin/answer/a563309)
