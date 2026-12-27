@@ -1,0 +1,19 @@
+# Sign-ins never belong here. This list is a safety net, not a place to rely on (see _shared/safety.md).
+.env
+.env.*
+*.key
+*.pem
+*token*.json
+*secret*.json
+*credentials*.json
+*cookies*
+browser-profile*/
+
+# Finished videos live in storage outside git; post.md says where.
+*.mp4
+*.mov
+*.webm
+*.mkv
+
+.DS_Store
+Thumbs.db
