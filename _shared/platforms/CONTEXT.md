@@ -1,17 +1,20 @@
 # Platform limits - one file per platform
 
-One job: hold what each platform allows, with the date it was checked and where it was read.
+One job: hold which post types each platform takes and what it allows, with the date it was checked and where it was read.
 
-| File | For |
-|---|---|
-| [youtube.md](youtube.md) | Shorts and long videos |
-| [instagram.md](instagram.md) | Reels |
-| [facebook.md](facebook.md) | Reels on a Page |
-| [tiktok.md](tiktok.md) | videos |
-| [x.md](x.md) | posts with video |
-| [linkedin.md](linkedin.md) | posts with video |
-| [threads.md](threads.md) | posts with video |
-| [snapchat.md](snapchat.md) | Spotlight |
+| File | video | short-video | image | carousel | text | thread | story | link |
+|---|---|---|---|---|---|---|---|---|
+| [youtube.md](youtube.md) | yes | yes | yes | yes | yes | no | no | ? |
+| [instagram.md](instagram.md) | as a Reel | yes | yes | yes | no | no | yes | in a story |
+| [facebook.md](facebook.md) (Page) | yes | yes | yes | yes | yes | no | yes | yes |
+| [tiktok.md](tiktok.md) | yes | yes | yes | yes | ? | no | ? | no |
+| [x.md](x.md) | yes | yes | yes | up to 4 | yes | yes | no | yes |
+| [linkedin.md](linkedin.md) | yes | yes | yes | yes | yes | no | no | yes |
+| [threads.md](threads.md) | yes | yes | yes | yes | yes | yes | no | yes |
+| [snapchat.md](snapchat.md) | up to 5 minutes | yes | in a story | no | no | no | yes | in a story or Spotlight |
+
+`?` means not confirmed. `no` means the official pages we read describe no such type. The details are in each file, and the file wins if this table disagrees.
+What each type is: [post-types](../post-types.md).
 
 ## How to read them
 - Open only the files of platforms the post goes to.

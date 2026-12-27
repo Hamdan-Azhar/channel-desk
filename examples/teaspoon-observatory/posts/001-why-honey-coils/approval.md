@@ -9,7 +9,7 @@ Newest first. One block for each time the owner said yes. A block covers only th
 | In their words | "Yes, post both at six." |
 | Where they said it | chat |
 | Version | commit `0000001` (invented) |
-| Video and cover | `honey-coils-v2.mp4`, `cover.jpg` |
+| Type and files | short-video: `honey-coils-v2.mp4`, `cover.jpg` |
 | Goes out | 2031-04-22 18:00 |
 | Good until | 2031-04-23 18:00 |
 

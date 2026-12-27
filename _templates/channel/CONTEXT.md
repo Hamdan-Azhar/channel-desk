@@ -10,10 +10,10 @@ language:             # the main language of the posts
 {One sentence: what this channel shows, and to whom.}
 
 ## The promise
-{What a viewer can count on in every video.}
+{What people can count on in every post.}
 
 ## Who it is for
-{One real kind of person: what they know already, when they watch, why they come back.}
+{One real kind of person: what they know already, when they look, why they come back.}
 
 ## Who decides
 | | |
@@ -22,8 +22,9 @@ language:             # the main language of the posts
 | Holds the sign-ins | {role, and where they are kept, in words} |
 | Posts | {the owner, a scheduler, …} |
 
-## Videos
-- Made with: {any tool, several, or a person}
+## Posts and media
+- Post types used here: {short-video, carousel, text …}
+- Videos and pictures are made with: {any tool, several, or a person}
 - Finished files are stored: {drive, storage service or release page, in words}
 
 ## Platforms

@@ -7,6 +7,8 @@ status: parked
 
 **Why someone would stop for it:** it reads like a real notice, and then it turns out to be science.
 
+**Post type:** short-video. As one image, the notice alone might be enough.
+
 **First second:** a typed card: "LOST: half a biscuit. Last seen at 16:02."
 
 **Other angles:**

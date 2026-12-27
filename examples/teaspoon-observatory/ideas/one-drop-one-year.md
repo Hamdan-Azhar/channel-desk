@@ -7,6 +7,8 @@ status: new
 
 **Why someone would stop for it:** the drop is the main character, and it leaves the kitchen in the first five seconds.
 
+**Post type:** video, the first long one here.
+
 **First second:** steam on a window, and one drop that starts to run.
 
 **Other angles:**

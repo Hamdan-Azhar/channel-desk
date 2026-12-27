@@ -1,5 +1,6 @@
 ---
 type: post
+post_type:            # video | short-video | image | carousel | text | thread | story | link
 status: draft         # draft | ready | closed | dropped
 platforms: []         # e.g. [youtube, instagram]
 when:                 # planned date and time, in the channel's time zone
@@ -8,41 +9,57 @@ when:                 # planned date and time, in the channel's time zone
 # {Title}
 
 From the idea: {link, or none}
-Trying out: {the one new thing in this post, or nothing}
 
-## Video
+## Media
+{What each type needs is in `_shared/post-types.md`. For a text or a thread without pictures, write "None: words only." and remove the tables.}
+
+One row per file, in the order they are shown:
+
+| # | File | Size and shape | Length | What it shows (alt text for a picture) |
+|---|---|---|---|---|
+| 1 | `{name}` | {32 MB · 1080×1920} | {0:58, or none} | {…} |
+
 | | |
 |---|---|
-| File | `{name}` |
-| Stored | {where, in words or a link; the file itself is not kept here} |
+| Stored | {this folder for pictures; for a video, where, in words or a link} |
 | Checksum | {sha256, if you can} |
-| Length, size, shape | {0:58 · 32 MB · 1080×1920} |
-| Captions | {burned in, a separate .srt, or none} |
-| Language | {…} |
+| Cover | {`cover.jpg` for a video; otherwise none} |
+| Captions | {video only: burned in, a separate .srt, or none} |
+| Language | {of the voice and of words in the picture} |
 | Made with | {any tool} |
 | AI made | {pictures, voice, music, or nothing} |
-| Cover | `cover.jpg` |
 
-## YouTube
+## {Platform}
+{One section per platform listed above. Every text gets a label and a code block, ready to copy. Use the labels this type needs, and remove the rest.
+If this platform gets another form, start with "As: {type}".}
+
 Title:
 ```
-{…}
+{video on platforms that have one}
 ```
-Description:
-```
-{…}
-```
-
-## Instagram
 Caption:
 ```
-{…}
+{video, short-video, image, carousel}
+```
+Text:
+```
+{text, link: the whole post}
+```
+Link:
+```
+{link, story: the full address, opened and checked}
+```
+Part 1 of {n}:
+```
+{thread: one block per part, in order}
+```
+Words on frame 1:
+```
+{story: one block per frame}
 ```
 
-{One section per platform listed above. Remove the others. Every text gets a label and a code block, ready to copy.}
-
 ## Settings that differ
-{Only where this post leaves the defaults in `platforms/`, with the reason.}
+{Only where this post leaves the defaults in `platforms/` or a rule in `RULES.md`, with the reason.}
 
 ## Must keep
 - {credits and lines that have to be in the text, and on which platforms}

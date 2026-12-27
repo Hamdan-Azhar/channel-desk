@@ -29,4 +29,4 @@
 
 ## A desk with real channels in it is private
 
-It holds account notes, unposted plans and numbers. Keep it on your own disk or in a **private** repository.
+It holds account notes and unposted plans. Keep it on your own disk or in a **private** repository.

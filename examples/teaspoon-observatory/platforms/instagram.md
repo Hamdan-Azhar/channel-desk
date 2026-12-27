@@ -25,8 +25,12 @@ Bio, ready to paste:
 One question, one spoon, one minute
 ```
 
+## Post types used here
+- short-video (a Reel) and carousel. No stories yet.
+
 ## Every post here
-- Automatic captions off: they are burned in.
+- Reels: automatic captions off, they are burned in.
+- Carousels: add the alt text to each picture before sharing.
 - Look at the cover in the grid preview before posting.
 
 ## Rules only for this platform

@@ -7,6 +7,8 @@ status: used
 
 **Why someone would stop for it:** it is the opposite of what you expect, and everyone owns a cup.
 
+**Post type:** short-video, because the leaves have to move.
+
 **First second:** the spoon comes out, and the leaves pull together into a little heap.
 
 **Other angles:**

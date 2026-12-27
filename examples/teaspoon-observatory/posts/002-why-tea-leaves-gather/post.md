@@ -1,5 +1,6 @@
 ---
 type: post
+post_type: short-video
 status: ready
 platforms: [youtube, instagram]
 when: 2031-05-02 18:00
@@ -8,20 +9,21 @@ when: 2031-05-02 18:00
 # Tea leaves gather in the middle. They shouldn't.
 
 From the idea: [why tea leaves gather](../../ideas/why-tea-leaves-gather.md)
-Trying out: a first line that says the viewer is wrong
 
-## Video
+## Media
+| # | File | Size and shape | Length | What it shows |
+|---|---|---|---|---|
+| 1 | `tea-leaves-v1.mp4` | 31 MB · 1080×1920 | 0:58 | tea leaves in a glass cup drift inwards and settle in a small heap |
+
 | | |
 |---|---|
-| File | `tea-leaves-v1.mp4` |
 | Stored | the owner's cloud drive, "finished" |
 | Checksum | not taken |
-| Length, size, shape | 0:58 · 31 MB · 1080×1920 |
+| Cover | `cover.jpg` (not included in this example) |
 | Captions | burned in |
 | Language | English |
 | Made with | phone camera, animation tool |
 | AI made | voice |
-| Cover | `cover.jpg` (not included in this example) |
 
 ## YouTube
 Title:
@@ -52,7 +54,7 @@ You'd expect them to fly outwards. But the water at the bottom drags on the cup,
 ```
 
 ## Settings that differ
-None.
+- The first line is a statement, not a question. The owner chose it on 2031-04-25, because it is what makes people look twice.
 
 ## Must keep
 - "Einstein explained it in 1926", on every platform.

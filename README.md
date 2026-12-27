@@ -3,18 +3,18 @@
 A template for running the social media side of one or more channels with any AI agent. It is made of plain files: no app,
 no database, nothing to install.
 
-Your videos can come from anywhere: an AI video tool, code, a camera, a friend. When one is finished, the desk holds
-everything that comes next, for each channel and each platform:
+It covers every kind of post: videos, short videos, images, carousels, text posts, threads, stories and links. Your videos and
+pictures can come from anywhere: an AI tool, code, a camera, a friend. The desk holds everything around them, for each channel
+and each platform:
 
 - **accounts**: profile texts, settings for every post, notes on how each account behaves
 - **rules**: what every post keeps, what it never does, and where an agent may play
 - **ideas**: a place to be bold, where nothing goes public
-- **post texts**: titles, captions and covers, one page per video, ready to copy
+- **posts**: titles, captions, threads, alt text and covers, one page per post, ready to copy
 - **approvals**: your yes, in your words, for exactly one version
 - **records**: what went out, where, when, and the link
-- **results**: the numbers, and what they taught
 
-It does not make videos. It does not post by itself, and it holds no passwords.
+It does not make videos or pictures. It does not post by itself, and it holds no passwords.
 
 ## Who it is for
 
@@ -31,10 +31,14 @@ was posted. It works for one person with one channel, and for several channels w
 2. **Open the folder in your agent** and say:
    > Read AGENTS.md, then set up my channel.
 3. **Answer its questions.** It fills in your channel's files and lists what is still missing.
-4. **When a video is finished, say:**
-   > Here is a finished video. Write its posts.
+4. **When you have something to post, say so:**
+   > Here is a finished video. Write its post for every platform.
 
-After that: "give me five ideas, one of them strange", "what is posted, and what is next?", "here are this week's numbers".
+   > Here are six photos. Make them a carousel.
+
+   > Write a thread from this idea.
+
+After that: "give me five ideas, one of them strange", "what is ready to go out?", "what is posted, and what is next?".
 
 ### Which agents
 
@@ -51,9 +55,9 @@ desk somewhere else and never writes your channels into itself.
 AGENTS.md            start here: what lives where, and where to go for each task
 CONTEXT.md           how the records work, their status words, which rule wins
 SKILL.md             for agents that load skills
-steps/               new-channel, 01_idea, 02_write, 03_approve, 04_post, 05_learn
-_shared/             safety, ideas and experiments, limits for 8 platforms
-_templates/          blank starters for channel, platform, idea, post, approval, record, results
+steps/               new-channel, 01_idea, 02_write, 03_approve, 04_post
+_shared/             safety, post types, ideas, limits for 8 platforms
+_templates/          blank starters for channel, platform, idea, post, approval, record
 channels/            your channels (empty)
 examples/            one invented channel, filled in
 ```
@@ -66,7 +70,8 @@ channels/my-channel/
 ├─ platforms/   youtube.md  instagram.md  …
 ├─ ideas/       one file per idea
 └─ posts/
-   └─ 001-first-video/   post.md  cover.jpg  approval.md  records/  results.md
+   ├─ 001-first-video/      post.md  cover.jpg  approval.md  records/
+   └─ 002-first-carousel/   post.md  01.jpg  02.jpg  approval.md  records/
 ```
 
 See [the example](examples/teaspoon-observatory/CONTEXT.md) for a filled-in one.
@@ -77,7 +82,7 @@ See [the example](examples/teaspoon-observatory/CONTEXT.md) for a filled-in one.
 [TikTok](_shared/platforms/tiktok.md) · [X](_shared/platforms/x.md) · [LinkedIn](_shared/platforms/linkedin.md) ·
 [Threads](_shared/platforms/threads.md) · [Snapchat](_shared/platforms/snapchat.md)
 
-Each file gives its limits with a date and a source, and says what could not be confirmed. Platforms change these often, so look at
+Each file says which post types the platform takes, gives its limits with a date and a source, and says what could not be confirmed. Platforms change these often, so look at
 the date. Corrections are welcome: see [CONTRIBUTING](CONTRIBUTING.md).
 
 ## Sign-ins and safety

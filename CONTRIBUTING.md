@@ -4,6 +4,7 @@ Thank you for helping. This is a template of plain files, so most changes are sm
 
 **Most useful**
 - A platform limit that changed. Edit its file in `_shared/platforms/`, add the link you read, and set the date to the day you read it. Official pages first.
+- A post type a platform started or stopped taking. Same file, same rule.
 - A new platform: copy `_templates/platform-reference.md`, and add a row in `_shared/platforms/CONTEXT.md`.
 - A step that confused you or your agent. Say what it did, and what you expected.
 

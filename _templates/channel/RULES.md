@@ -3,7 +3,8 @@
 What every post keeps. What is not written here is open. New rules enter only with the owner's yes, with the date.
 
 ## Every post
-- {e.g. the first line is a question the video answers}
+- {e.g. the first line is a question the post answers}
+- Pictures: {alt text on every one, words large enough to read on a phone, …}
 
 ## Words
 - {tone, person, words we use, words we don't}
@@ -14,7 +15,7 @@ What every post keeps. What is not written here is open. New rules enter only wi
 - AI: {what is made with AI here, and which platform settings go with it}
 
 ## Rhythm
-- {how often, which days and hours, which platform first}
+- {how often, which days and hours, which platform first, which post types on which days}
 
 ## Never
 - {topics, claims, tricks, people}
@@ -23,6 +24,3 @@ What every post keeps. What is not written here is open. New rules enter only wi
 - An agent may freely try: {formats, first lines, covers, new kinds of posts …}
 - Ask first: {…}
 - Too far: {…}
-
-## Lessons
-Newest first: the date, the lesson, and the posts that taught it.

@@ -13,10 +13,10 @@ Do NOT load: other channels, `../examples/` beyond a quick look at the shape.
 ## Process
 1. Ask a few questions at a time, and only what the files need:
    - What is the channel about, now and later? Who is it for, and what do they get from it?
-   - Which platforms are in use today, and which are only a wish?
+   - Which platforms are in use today, and which are only a wish? Which kinds of post does each get?
    - What must every post have, and what must never appear?
    - Who says yes before something goes out? Who holds the sign-ins?
-   - Where do videos come from, and where are finished ones stored?
+   - Where do videos and pictures come from, and where are finished ones stored?
    - How bold may ideas be? What would be going too far?
 2. Copy `_templates/channel/` to `channels/<channel>/` and fill `CONTEXT.md` and `RULES.md`. Use the owner's own words where you can.
 3. For each platform, copy `_templates/platform.md` to `platforms/<platform>.md`. Put every text that gets pasted into a

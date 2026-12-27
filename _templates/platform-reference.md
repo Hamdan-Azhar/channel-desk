@@ -2,13 +2,27 @@
 
 Checked {date}. Limits change often: before relying on a number for something that matters, open its source.
 
+## Post types
+
+| Type | Taken? | Called here, and what it needs | Source |
+|---|---|---|---|
+| video | {yes, no, or not confirmed} | {…} | [1] |
+| short-video | {…} | {…} | [1] |
+| image | {…} | {…} | [1] |
+| carousel | {…} | {how many, and of what} | [1] |
+| text | {…} | {…} | [1] |
+| thread | {…} | {…} | [1] |
+| story | {…} | {…, and how long it stays} | [1] |
+| link | {…} | {preview card, clickable or not} | [1] |
+
+## Limits
+
 | What | Limit | Source |
 |---|---|---|
-| Post text | {…} | [1] |
+| Post text | {…, and how it is counted} | [1] |
 | Video length | {…} | [1] |
-| File size | {…} | [1] |
-| Shape and size | {…} | [1] |
-| File format | {…} | [1] |
+| Video file | {size, shape, format} | [1] |
+| Image file | {size, shape, format} | [1] |
 | Cover | {…} | [1] |
 | Handle | {…} | [1] |
 

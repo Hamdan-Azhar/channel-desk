@@ -1,5 +1,6 @@
 ---
 type: post
+post_type: short-video
 status: closed
 platforms: [youtube, instagram]
 when: 2031-04-22 18:00
@@ -8,20 +9,21 @@ when: 2031-04-22 18:00
 # Why does honey coil like a rope?
 
 From the idea: none, the owner asked for it
-Trying out: a question as the first line
 
-## Video
+## Media
+| # | File | Size and shape | Length | What it shows |
+|---|---|---|---|---|
+| 1 | `honey-coils-v2.mp4` | 28 MB · 1080×1920 | 0:52 | a thin stream of honey folds itself into a neat coil on a white plate |
+
 | | |
 |---|---|
-| File | `honey-coils-v2.mp4` |
 | Stored | the owner's cloud drive, "finished" |
 | Checksum | not taken |
-| Length, size, shape | 0:52 · 28 MB · 1080×1920 |
+| Cover | `cover.jpg` (not included in this example) |
 | Captions | burned in |
 | Language | English |
 | Made with | phone camera, animation tool |
 | AI made | voice |
-| Cover | `cover.jpg` (not included in this example) |
 
 ## YouTube
 Title:

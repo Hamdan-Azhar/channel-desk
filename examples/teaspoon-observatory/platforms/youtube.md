@@ -27,13 +27,16 @@ Small wonders of the kitchen, watched closely. One question, one spoon, one minu
 New videos on Tuesdays and Fridays.
 ```
 
+## Post types used here
+- short-video (a Short), and carousel (a post on the Posts tab).
+
 ## Every post here
-- A Short, public, not made for kids, comments on.
-- AI use: read the question each time. The voice is generated; the pictures are real.
+- A video is a Short, public, not made for kids, comments on.
+- AI use: read the question each time. The voice is generated; what you see is real.
 - Automatic subtitles off: the captions are burned in.
 
 ## Rules only for this platform
-- Pin a comment that asks what to watch next.
+- Under a video, pin a comment that asks what to watch next.
 
 ## Sign-in
 The owner, in their password manager.

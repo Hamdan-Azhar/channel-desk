@@ -1,12 +1,12 @@
 ---
 name: channel-desk
-description: Runs the social media side of one or more channels from plain files, whatever tool made the videos. Keeps each channel's accounts, rules, ideas, post texts, approvals, posting records and results, per platform (YouTube, Instagram, TikTok, Facebook, X, LinkedIn, Threads, Snapchat). Use when a finished video needs titles, captions, a cover or a posting plan, when setting up a channel or a new platform, when looking for post ideas or experiments, when recording what was posted or how it did, or for "what is posted, what is next". Not for making or editing videos.
+description: Runs the social media side of one or more channels from plain files. Keeps each channel's accounts, rules, ideas, post texts, approvals and posting records, per platform (YouTube, Instagram, TikTok, Facebook, X, LinkedIn, Threads, Snapchat). Covers every kind of post - videos, short videos, images, carousels, text posts, threads, stories, link posts. Use when a post needs writing (titles, captions, alt text, a thread, a cover, a posting plan), when setting up a channel or a new platform, when looking for post ideas, when recording what was posted, or for "what is posted, what is next". Not for making or editing videos or pictures.
 license: MIT
 ---
 
 # Channel desk
 
-A desk is a folder of plain files that holds everything about a channel except the videos and the sign-ins. This skill
+A desk is a folder of plain files that holds everything about a channel except its video files and the sign-ins. This skill
 finds the desk, or sets one up, and then follows the desk's own files.
 
 ## 1. Find the desk

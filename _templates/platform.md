@@ -25,6 +25,9 @@ Bio, ready to paste:
 {…}
 ```
 
+## Post types used here
+- {short-video, image, text …; what the platform takes is in the limits file}
+
 ## Every post here
 - {settings that are the same each time: who can see it, comments, AI label, automatic captions}
 
@@ -35,4 +38,4 @@ Bio, ready to paste:
 {Who holds it and where it is kept, in words. Never the sign-in itself: see `_shared/safety.md`.}
 
 ## Notes
-{What this account has taught: features not unlocked yet, odd behaviour, each with its date.}
+{What to know about this account: features not unlocked yet, odd behaviour, each with its date.}
