@@ -24,10 +24,18 @@ Checked {date}. Limits change often: before relying on a number for something th
 | Video file | {size, shape, format} | [1] |
 | Image file | {size, shape, format} | [1] |
 | Cover | {…} | [1] |
-| Handle | {…} | [1] |
+| Handle | {length, and which characters} | [1] |
+| Name and bio | {…} | [1] |
+| Profile picture and banner | {size, and what gets cropped or covered} | [1] |
 
 ## Good to know
 - {what surprises people here}
+
+## The account
+- {what a new account needs here: its type, what it hangs under, who may help run it}
+
+## Earning
+- {the platform's own thresholds, or leave this part out}
 
 ## Made with AI
 - {the platform's own rule and where its setting is}

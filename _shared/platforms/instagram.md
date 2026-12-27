@@ -36,6 +36,18 @@ Checked 2026-12-27. Limits change often: before relying on a number for somethin
 - New accounts don't get the Link sticker at once [5].
 - Posting through the API needs a professional account [3].
 - The API pages give the daily limit as 100 posts in one place and 50 in another. Plan with 50 [3].
+- The profile grid shows posts and Reel covers cropped to 3:4 from the middle [6]. On a 1080×1920 cover that keeps the middle 1440 pixels: 240 are cut
+  at the top and 240 at the bottom.
+- Politics, elections and social issues: Meta showed less of these from 2021, and said in January 2025 that it is bringing them back, by what each person
+  likes and looks at [7]. Older advice that such posts reach only followers is out of date.
+
+## The account
+Menu names move. These steps come from use in December 2026, not from an official page.
+- Make it inside the app from an account the owner already has: "Add account", then "Create new account".
+- Switch it to a professional account, type Creator, for insights and for posting through the API.
+- Put it in the same Accounts Center as the Facebook profile that runs the channel's Page, and link the Page. Then one Reel can go to both. Each keeps its own
+  name, followers and posts.
+- Threads uses the same sign-in: claim the handle there too.
 
 ## Made with AI
 - Meta asks people to say when realistic content was made with AI, and labels what it detects. Realistic AI content without a label can lose its place in recommendations [4].
@@ -43,7 +55,8 @@ Checked 2026-12-27. Limits change often: before relying on a number for somethin
 ## Not confirmed
 - Whether a web address in a caption can be tapped. No official page on it was read. Don't build a post on it.
 - The app's own limits for Reel length and for pictures in a carousel. The numbers above are the API's.
-- How the profile grid crops a cover. Keep faces and words near the middle, and look at the preview.
+- Limits for the profile: 30 characters for the name, 30 for the handle (letters, numbers, `.` and `_`), 150 for the bio and 5 links are often quoted. Instagram's
+  help pages could not be opened. The counter on the edit screen decides.
 
 ## Sources
 1. [Instagram API: media](https://developers.facebook.com/documentation/instagram-platform/instagram-graph-api/reference/ig-user/media)
@@ -51,3 +64,5 @@ Checked 2026-12-27. Limits change often: before relying on a number for somethin
 3. [Instagram API: publishing](https://developers.facebook.com/documentation/instagram-platform/content-publishing)
 4. [Meta: labelling AI-generated content](https://about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content-and-manipulated-media/)
 5. [Instagram: links in stories](https://about.instagram.com/blog/announcements/expanding-sharing-links-in-stories-to-everyone)
+6. [Kapwing: the new grid](https://www.kapwing.com/resources/instagrams-new-grid-layout-size-and-dimensions-2025/) (not an official page; it quotes the head of Instagram)
+7. [Meta: political content, January 2025](https://about.fb.com/news/2025/01/meta-more-speech-fewer-mistakes/)

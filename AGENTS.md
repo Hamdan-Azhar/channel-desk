@@ -10,7 +10,7 @@ pictures arrive finished, from any tool. Nothing here makes them, and nothing he
 |---|---|
 | `channels/` | the product: one folder per channel, with everything about it |
 | `steps/` | how the work goes, one file per step; open one at a time |
-| `_shared/` | the same for every channel: [safety](_shared/safety.md), [post types](_shared/post-types.md), [ideas](_shared/creative.md), [platform limits](_shared/platforms/CONTEXT.md) |
+| `_shared/` | the same for every channel: [safety](_shared/safety.md), [post types](_shared/post-types.md), [ideas](_shared/creative.md), [new accounts](_shared/new-accounts.md), [platform limits](_shared/platforms/CONTEXT.md) |
 | `_templates/` | blank starters: new work is a copy, not a blank page |
 | `examples/` | one invented channel, filled in. Look at its shape, never at its facts |
 

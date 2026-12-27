@@ -27,11 +27,21 @@ Checked 2026-12-27. Limits change often: before relying on a number for somethin
 | Photo | JPEG, PNG, GIF, BMP or TIFF, up to 10 MB; PNG better under 1 MB (API) | [3] |
 | Story photo | the same as a photo (API) | [4] |
 | Story video | 3 to 60 seconds, 9:16, 1080×1920 recommended, at least 540×960 (API) | [4] |
+| Username of a Page | at least 5 characters; periods and capitals don't make it different from another | [5] |
+| Cover photo | at least 400×150; loads fastest as an sRGB JPG of 851×315 under 100 KB | [6] |
 
 ## Good to know
 - The Reels API posts to Pages only, not to personal profiles [1].
 - A photo or video used in an earlier post cannot be used again for a story through the API [4].
 - A Reel posted to a Page through the API is always public [1].
+- Politics, elections and social issues: the same as on Instagram, see "Good to know" in [instagram.md](instagram.md).
+
+## The account
+- A channel is a Page, run from the owner's own Facebook account [7]. Not a second personal profile.
+- To send one Reel to the Page and to Instagram, link the two: see "The account" in [instagram.md](instagram.md).
+
+## Earning
+- The Page's professional dashboard says what is open to it. No official page with thresholds was read, so promise nothing.
 
 ## Made with AI
 - The same rules as Instagram: see "Made with AI" in [instagram.md](instagram.md).
@@ -39,9 +49,14 @@ Checked 2026-12-27. Limits change often: before relying on a number for somethin
 ## Not confirmed
 - How long a text may be, for any type, and how many photos fit in one post. The API pages give no number.
 - Length and size of a video that is not a Reel, and how long a Reel may be when posted in the app. Read the upload screen.
+- How long the bio may be. About 100 characters is often quoted; the counter decides.
+- Which part of a cover a phone shows. Keep words and faces in the middle, and look at it on a phone.
 
 ## Sources
 1. [Reels publishing API](https://developers.facebook.com/documentation/video-api/guides/reels-publishing)
 2. [Pages API: posts](https://developers.facebook.com/documentation/pages-api/posts)
 3. [Page photos](https://developers.facebook.com/docs/graph-api/reference/page/photos)
 4. [Page stories API](https://developers.facebook.com/documentation/video-api/page-stories-api)
+5. [Usernames](https://www.facebook.com/help/105399436216001) (read as a search engine's copy)
+6. [Page picture and cover sizes](https://www.facebook.com/help/125379114252045) (read as a search engine's copy)
+7. [Create a Page](https://www.facebook.com/help/104002523024878) (read as a search engine's copy)

@@ -56,7 +56,7 @@ AGENTS.md            start here: what lives where, and where to go for each task
 CONTEXT.md           how the records work, their status words, which rule wins
 SKILL.md             for agents that load skills
 steps/               new-channel, 01_idea, 02_write, 03_approve, 04_post
-_shared/             safety, post types, ideas, limits for 8 platforms
+_shared/             safety, post types, ideas, new accounts, limits for 8 platforms
 _templates/          blank starters for channel, platform, idea, post, approval, record
 channels/            your channels (empty)
 examples/            one invented channel, filled in
@@ -82,7 +82,7 @@ See [the example](examples/teaspoon-observatory/CONTEXT.md) for a filled-in one.
 [TikTok](_shared/platforms/tiktok.md) · [X](_shared/platforms/x.md) · [LinkedIn](_shared/platforms/linkedin.md) ·
 [Threads](_shared/platforms/threads.md) · [Snapchat](_shared/platforms/snapchat.md)
 
-Each file says which post types the platform takes, gives its limits with a date and a source, and says what could not be confirmed. Platforms change these often, so look at
+Each file says which post types the platform takes, gives its limits with a date and a source, what a new account there needs, and what could not be confirmed. Platforms change these often, so look at
 the date. Corrections are welcome: see [CONTRIBUTING](CONTRIBUTING.md).
 
 ## Sign-ins and safety
